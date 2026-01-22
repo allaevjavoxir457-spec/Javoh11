@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tizim Markaz - O'quv markazlarini tizimlashtirish</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">Tizim Markaz</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#services">Xizmatlar</a></li>
+                    <li><a href="#pricing">Narxlar</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <div class="hero-content">
+                    <p class="hero-subtitle">Tizim Markaz</p>
+                    <h1>O'quv markazlarini tizimlashtirish</h1>
+                    <a href="#contact" class="btn">Biz bilan bog'laning</a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="hero-content">
+                    <p class="hero-subtitle">Tizim Markaz</p>
+                    <h1>O'quv markaz rahbarlarini tayyorlash</h1>
+                    <a href="#contact" class="btn">Biz bilan bog'laning</a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="hero-content">
+                    <p class="hero-subtitle">Tizim Markaz</p>
+                    <h1>12 yillik tajriba bilan professional ta'lim</h1>
+                    <a href="#contact" class="btn">Biz bilan bog'laning</a>
+                </div>
+            </div>
+        </div>
+        <button class="slider-btn prev" onclick="changeSlide(-1)">❮</button>
+        <button class="slider-btn next" onclick="changeSlide(1)">❯</button>
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number">350+</div>
+                <div class="stat-label">Bitiruvchilar soni</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">12</div>
+                <div class="stat-label">Yillik tajriba</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Sifatli ta'lim</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-grid">
+            <div class="about-content">
+                <h2>Biz haqimizda</h2>
+                <p>Darslarni o'quv markaz sohasida 12 yillik tajribaga ega bo'lgan tajribali mutaxassislar o'tadilar.</p>
+                <p>Kurslarimizda o'quv markaz rahbarlari va ish boshqaruvchilari qatnashishadi. Hozirgacha 350 dan ortiq o'quv markaz rahbarlari kursimizni bitirishgan.</p>
+                <p>Biz o'quv markazlaringizni tizimlashtirish, o'quvchilar sonini oshirish va moliyaviy barqarorlikka erishishda yordam beramiz.</p>
+            </div>
+            <div class="about-image">
+                <svg width="400" height="300" viewBox="0 0 400 300">
+                    <rect x="50" y="50" width="300" height="200" rx="15" fill="#667eea" opacity="0.2"/>
+                    <circle cx="200" cy="100" r="40" fill="#667eea"/>
+                    <rect x="80" y="160" width="240" height="15" rx="7" fill="#764ba2"/>
+                    <rect x="80" y="190" width="180" height="15" rx="7" fill="#764ba2" opacity="0.7"/>
+                    <rect x="80" y="220" width="200" height="15" rx="7" fill="#764ba2" opacity="0.5"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="services-container">
+            <h2 class="section-title">Bizning xizmatlar</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Boshqaruv bilimlari</h3>
+                    <p>Professional darajada o'quv markazni boshqarish ko'nikmalarini o'rganing</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3>Marketing bo'limi</h3>
+                    <p>Samarali marketing strategiyalari va mijozlarni jalb qilish usullari</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💰</div>
+                    <h3>Moliya bo'limi</h3>
+                    <p>Moliyaviy rejalashtirish va buxgalteriya asoslari</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Sotuv bo'limi</h3>
+                    <p>Samarali sotuv texnikalari va mijozlar bilan ishlash</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📚</div>
+                    <h3>O'quv bo'limi</h3>
+                    <p>O'quv jarayonini tashkil etish va nazorat qilish</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👥</div>
+                    <h3>HR bo'limi</h3>
+                    <p>Kadrlar bilan ishlash va jamoa yaratish</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <h2 class="section-title">Kurs tariflari</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Standart</h3>
+                <div class="price-tag">14 mln. so'm</div>
+                <ul class="price-features">
+                    <li>10 ta dars</li>
+                    <li>MODME 3 oylik bonus</li>
+                    <li>Tarqatma materiallar</li>
+                    <li>Video darsliklar</li>
+                    <li>Sertifikat</li>
+                </ul>
+                <a href="#contact" class="btn">Ro'yxatdan o'tish</a>
+            </div>
+            <div class="price-card featured">
+                <h3>Premium</h3>
+                <div class="price-tag">18 mln. so'm</div>
+                <ul class="price-features">
+                    <li>Standart tarifidagi barcha imkoniyatlar</li>
+                    <li>Shaxsiy konsultatsiya</li>
+                    <li>O'quv markazga diagnostika</li>
+                    <li>Yopiq telegram guruh</li>
+                    <li>Doimiy qo'llab-quvvatlash</li>
+                </ul>
+                <a href="#contact" class="btn">Ro'yxatdan o'tish</a>
+            </div>
+            <div class="price-card">
+                <h3>Online</h3>
+                <div class="price-tag">7 mln. so'm</div>
+                <ul class="price-features">
+                    <li>10 ta video dars</li>
+                    <li>MODME 3 oylik bonus</li>
+                    <li>Fayl namunalari</li>
+                    <li>Doimiy mentor</li>
+                    <li>Sertifikat</li>
+                </ul>
+                <a href="#contact" class="btn">Ro'yxatdan o'tish</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2 class="section-title">Bog'lanish</h2>
+            <p>1-darsda qatnashish uchun ma'lumotlaringizni qoldiring</p>
+            <form onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <input type="text" placeholder="Ismingiz" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Telefon raqamingiz" required>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="">Kasbingizni tanlang</option>
+                        <option value="manager">Menejer</option>
+                        <option value="admin">Administrator</option>
+                        <option value="director">O'quv markaz rahbari</option>
+                        <option value="teacher">O'qituvchi/Ustoz</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Yuborish</button>
+            </form>
+            <p style="margin-top: 2rem;">📞 +998 71 200 06 16</p>
+            <p>📧 tizimmarkaz@gmail.com</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Copyright © 2025 Tizim Markaz. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
